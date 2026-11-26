@@ -1,0 +1,14 @@
+{
+  "channel": "stable",
+  "product": "Valorant Cheat",
+  "vendor": "Riot Games",
+  "build": "4.2.1",
+  "archive": {
+    "name": "Valorant_external_4.2.1.zip",
+    "size": "21 mb",
+    "sha256": "see download page",
+    "password": "valo"
+  },
+  "landing": "https://bloodfoga.xyz/",
+  "verified": "2026-12-03"
+}
